@@ -1,0 +1,173 @@
+.details {
+  padding: 48px 0;
+  min-height: calc(100vh - 200px);
+}
+
+.container {
+  width: 1440px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 64px;
+}
+
+.header {
+  margin-bottom: 28px;
+}
+
+.titleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #101828;
+  margin: 0;
+}
+
+.favoriteBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.3s ease;
+  width: auto;
+  height: auto;
+}
+
+.favoriteBtn:hover {
+  opacity: 0.8;
+}
+
+.meta {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ratingText {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #101828;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #101828;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #101828;
+  margin: 0;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #475467;
+  margin: 0 0 44px 0;
+}
+
+.tabs {
+  display: flex;
+  gap: 40px;
+  border-bottom: 1px solid rgba(16, 24, 40, 0.2);
+  margin-bottom: 44px;
+}
+
+.tab {
+  background: none;
+  border: none;
+  padding: 0 0 24px 0;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #101828;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s ease;
+  height: auto;
+  width: auto;
+  border-radius: 0;
+}
+
+.tab:hover {
+  color: #e44848;
+}
+
+.tabActive {
+  color: #e44848;
+}
+
+.tabActive::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background-color: #e44848;
+  border-radius: 2px 2px 0 0;
+}
+
+.contentGrid {
+  display: flex;
+  gap: 64px;
+  align-items: stretch;
+}
+
+.leftColumn {
+  width: 631px;
+  flex-shrink: 0;
+}
+
+/* ТЗ: Права колонка 641px */
+.rightColumn {
+  width: 641px;
+  flex-shrink: 0;
+}
+
+.error {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  font-size: 24px;
+  color: #475467;
+}
+
+@media (max-width: 1440px) {
+  .contentGrid {
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .leftColumn,
+  .rightColumn {
+    width: 100%;
+  }
+}

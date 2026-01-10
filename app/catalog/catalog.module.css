@@ -1,0 +1,45 @@
+/* app/catalog/catalog.module.css */
+.catalog {
+  padding-top: 48px;
+  padding-bottom: 48px;
+  min-height: calc(100vh - 72px);
+}
+
+.container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 64px;
+  display: flex;
+  gap: 64px;
+  align-items: flex-start;
+}
+
+.content {
+  width: 888px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.noResults {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  font-size: 18px;
+  color: #475467;
+}
+
+.loadMoreWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
