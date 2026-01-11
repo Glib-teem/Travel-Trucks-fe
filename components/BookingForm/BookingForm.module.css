@@ -1,3 +1,4 @@
+/* component/bookingform.module.css */
 .formContainer {
   width: 641px;
   padding: 44px;
@@ -7,7 +8,6 @@
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  min-height: 100%;
 }
 
 .formHeader {
@@ -112,9 +112,10 @@
 .form button[type='submit'] {
   width: 166px;
   height: 56px;
-  margin: auto auto 56px;
+  margin-top: 24px;
   align-self: center;
-  flex-shrink: 0;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 @media (max-width: 1440px) {

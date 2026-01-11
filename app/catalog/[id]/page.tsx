@@ -61,7 +61,6 @@ export default function CamperDetailsPage() {
   return (
     <div className={styles.details}>
       <div className={styles.container}>
-        {/* БЛОК 1: Header */}
         <div className={styles.header}>
           <div className={styles.titleRow}>
             <h1 className={styles.title}>{camper.name}</h1>
@@ -81,19 +80,17 @@ export default function CamperDetailsPage() {
           </div>
 
           <div className={styles.meta}>
-            <div className={styles.rating}>
+            <span className={styles.rating}>
               <Icon
-                name="icon-star-filled"
+                name="icon-star"
                 width={16}
                 height={16}
               />
-              <span className={styles.ratingText}>
-                {camper.rating} ({reviewsCount} Reviews)
-              </span>
-            </div>
+              {camper.rating}({reviewsCount} Reviews)
+            </span>
             <div className={styles.location}>
               <Icon
-                name="icon-map"
+                name="icon-location"
                 width={16}
                 height={16}
               />
@@ -104,16 +101,13 @@ export default function CamperDetailsPage() {
           <p className={styles.price}>{formatPrice(camper.price)}</p>
         </div>
 
-        {/* БЛОК 2: Gallery */}
         <CamperGallery
           gallery={camper.gallery}
           name={camper.name}
         />
 
-        {/* БЛОК 3: Description */}
         <p className={styles.description}>{camper.description}</p>
 
-        {/* БЛОК 4: Tabs */}
         <div className={styles.tabs}>
           <button
             className={`${styles.tab} ${activeTab === 'features' ? styles.tabActive : ''}`}
@@ -129,7 +123,6 @@ export default function CamperDetailsPage() {
           </button>
         </div>
 
-        {/* БЛОК 5 і 6: Незалежні колонки з вирівнюванням по верху */}
         <div className={styles.contentGrid}>
           <div className={styles.leftColumn}>
             {activeTab === 'features' ? (

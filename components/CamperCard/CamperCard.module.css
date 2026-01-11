@@ -1,6 +1,7 @@
+/* component/campercard.module.css */
 .card {
   width: 888px;
-  height: 368px;
+  min-height: 368px;
   display: flex;
   gap: 24px;
   padding: 24px;
@@ -115,6 +116,14 @@
   line-height: 1.5;
   color: #101828;
   text-decoration: underline;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ratingText svg {
+  display: block;
+  flex-shrink: 0;
 }
 
 .location {
@@ -124,6 +133,11 @@
   font-size: 16px;
   line-height: 1.5;
   color: #101828;
+}
+
+.location svg {
+  display: block;
+  flex-shrink: 0;
 }
 
 .description {
@@ -148,7 +162,7 @@
   align-items: center;
   gap: 8px;
   padding: 12px 18px;
-  background-color: #f2f4f7;
+  background-color: #edf0f3;
   border-radius: 100px;
   font-size: 16px;
   line-height: 1.25;

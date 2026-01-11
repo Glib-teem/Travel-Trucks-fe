@@ -88,18 +88,18 @@ export const CamperCard: React.FC<CamperCardProps> = ({ camper }) => {
 
           <div className={styles.meta}>
             <div className={styles.rating}>
-              <Icon
-                name="icon-star-filled"
-                width={16}
-                height={16}
-              />
               <span className={styles.ratingText}>
-                {camper.rating} ({camper.reviews?.length || 0} Reviews)
+                <Icon
+                  name="icon-star"
+                  width={16}
+                  height={16}
+                />
+                {camper.rating}({camper.reviews?.length || 0} Reviews)
               </span>
             </div>
             <div className={styles.location}>
               <Icon
-                name="icon-map"
+                name="icon-location"
                 width={16}
                 height={16}
               />

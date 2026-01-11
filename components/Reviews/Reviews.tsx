@@ -13,7 +13,7 @@ export const Reviews: React.FC<ReviewsProps> = ({ reviews }) => {
     return Array.from({ length: 5 }, (_, index) => (
       <Icon
         key={index}
-        name={index < rating ? 'icon-star-filled' : 'icon-star'}
+        name={index < rating ? 'icon-star' : 'icon-star-empty'}
         width={16}
         height={16}
       />
